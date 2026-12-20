@@ -1,0 +1,2 @@
+1002 patient images: 10 tumor, 992 normal (threshold 0.5)
+Saved predictions.csv; tumor images copied to predicted_tumors/

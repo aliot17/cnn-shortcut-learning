@@ -1,0 +1,9 @@
+# Course data (not redistributed)
+baseline/training/
+baseline/patient_data/
+baseline/predicted_tumors/
+baseline/predictions.csv
+augmented/data/
+.venv/
+__pycache__/
+.DS_Store

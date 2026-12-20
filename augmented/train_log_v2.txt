@@ -1,0 +1,72 @@
+Found 12263 files belonging to 2 classes.
+Found 800 files belonging to 2 classes.
+.venv/lib/python3.13/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  saved augmented_examples.png
+Epoch 1/30
+.venv/lib/python3.13/site-packages/keras/src/trainers/epoch_iterator.py:164: UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+384/384 - 112s - 291ms/step - accuracy: 0.5388 - loss: 0.6952 - val_accuracy: 0.5537 - val_loss: 0.6784
+Epoch 2/30
+384/384 - 114s - 296ms/step - accuracy: 0.5936 - loss: 0.6672 - val_accuracy: 0.6000 - val_loss: 0.6580
+Epoch 3/30
+384/384 - 125s - 326ms/step - accuracy: 0.6639 - loss: 0.6101 - val_accuracy: 0.6787 - val_loss: 0.5780
+Epoch 4/30
+384/384 - 136s - 353ms/step - accuracy: 0.7626 - loss: 0.5027 - val_accuracy: 0.7475 - val_loss: 0.4991
+Epoch 5/30
+384/384 - 150s - 390ms/step - accuracy: 0.8522 - loss: 0.3636 - val_accuracy: 0.6737 - val_loss: 0.6021
+Epoch 6/30
+384/384 - 151s - 394ms/step - accuracy: 0.8867 - loss: 0.2938 - val_accuracy: 0.6837 - val_loss: 0.6181
+Epoch 7/30
+384/384 - 152s - 395ms/step - accuracy: 0.9056 - loss: 0.2521 - val_accuracy: 0.7113 - val_loss: 0.5751
+Epoch 8/30
+384/384 - 161s - 420ms/step - accuracy: 0.9205 - loss: 0.2169 - val_accuracy: 0.8313 - val_loss: 0.3571
+Epoch 9/30
+384/384 - 168s - 438ms/step - accuracy: 0.9295 - loss: 0.1865 - val_accuracy: 0.9463 - val_loss: 0.1523
+Epoch 10/30
+384/384 - 168s - 437ms/step - accuracy: 0.9350 - loss: 0.1804 - val_accuracy: 0.9588 - val_loss: 0.1347
+Epoch 11/30
+384/384 - 162s - 421ms/step - accuracy: 0.9443 - loss: 0.1503 - val_accuracy: 0.9575 - val_loss: 0.1132
+Epoch 12/30
+384/384 - 158s - 411ms/step - accuracy: 0.9467 - loss: 0.1512 - val_accuracy: 0.8900 - val_loss: 0.2653
+Epoch 13/30
+384/384 - 167s - 436ms/step - accuracy: 0.9539 - loss: 0.1339 - val_accuracy: 0.7788 - val_loss: 0.4677
+Epoch 14/30
+384/384 - 162s - 421ms/step - accuracy: 0.9619 - loss: 0.1153 - val_accuracy: 0.9563 - val_loss: 0.1129
+Epoch 15/30
+384/384 - 158s - 413ms/step - accuracy: 0.9649 - loss: 0.1027 - val_accuracy: 0.9400 - val_loss: 0.1559
+Epoch 16/30
+384/384 - 160s - 416ms/step - accuracy: 0.9547 - loss: 0.1265 - val_accuracy: 0.9525 - val_loss: 0.1056
+Epoch 17/30
+384/384 - 161s - 420ms/step - accuracy: 0.9704 - loss: 0.0930 - val_accuracy: 0.9688 - val_loss: 0.0756
+Epoch 18/30
+384/384 - 173s - 451ms/step - accuracy: 0.9643 - loss: 0.1031 - val_accuracy: 0.9613 - val_loss: 0.1070
+Epoch 19/30
+384/384 - 187s - 487ms/step - accuracy: 0.9472 - loss: 0.1545 - val_accuracy: 0.9737 - val_loss: 0.0670
+Epoch 20/30
+384/384 - 185s - 481ms/step - accuracy: 0.9675 - loss: 0.0991 - val_accuracy: 0.9350 - val_loss: 0.1703
+Epoch 21/30
+384/384 - 181s - 472ms/step - accuracy: 0.9724 - loss: 0.0829 - val_accuracy: 0.9737 - val_loss: 0.0744
+Epoch 22/30
+384/384 - 172s - 448ms/step - accuracy: 0.9759 - loss: 0.0753 - val_accuracy: 0.9675 - val_loss: 0.0857
+Epoch 23/30
+384/384 - 173s - 452ms/step - accuracy: 0.9716 - loss: 0.0898 - val_accuracy: 0.9688 - val_loss: 0.0796
+Epoch 24/30
+384/384 - 167s - 436ms/step - accuracy: 0.9735 - loss: 0.0761 - val_accuracy: 0.9800 - val_loss: 0.0462
+Epoch 25/30
+384/384 - 163s - 423ms/step - accuracy: 0.9765 - loss: 0.0779 - val_accuracy: 0.9762 - val_loss: 0.0642
+Epoch 26/30
+384/384 - 162s - 422ms/step - accuracy: 0.9746 - loss: 0.0789 - val_accuracy: 0.9737 - val_loss: 0.0560
+Epoch 27/30
+384/384 - 164s - 428ms/step - accuracy: 0.9788 - loss: 0.0643 - val_accuracy: 0.9875 - val_loss: 0.0316
+Epoch 28/30
+384/384 - 163s - 424ms/step - accuracy: 0.9741 - loss: 0.0845 - val_accuracy: 0.9200 - val_loss: 0.1654
+Epoch 29/30
+384/384 - 164s - 426ms/step - accuracy: 0.9729 - loss: 0.0855 - val_accuracy: 0.9800 - val_loss: 0.0437
+Epoch 30/30
+384/384 - 169s - 439ms/step - accuracy: 0.9777 - loss: 0.0738 - val_accuracy: 0.9837 - val_loss: 0.0374
+  saved training_curves_v2.png
+  validation accuracy, original colours: 0.998 (n=800)
+  validation accuracy, colour-jittered: 0.988 (n=800)
+Saved model to cell_classifier_v2.keras
+EXIT 0

@@ -1,0 +1,25 @@
+
+Share predicted tumor (held-out validation cells, dot count unchanged)
+                               cell_classifier.keras  cell_classifier_v2.ker
+normal original           n=100                    0.00                    0.00
+normal dots -1 px         n= 99                    0.00                    0.00
+normal dots +2 px         n= 97                    0.99                    0.00
+normal dots +4 px         n= 93                    1.00                    0.00
+normal yellow-green dots  n=100                    0.00                    0.00
+normal inverted           n=100                    0.00                    0.00
+tumor  original           n=100                    0.99                    1.00
+tumor  dots -1 px         n= 98                    1.00                    1.00
+tumor  dots +2 px         n= 96                    0.99                    0.99
+tumor  dots +4 px         n= 90                    0.99                    1.00
+tumor  yellow-green dots  n=100                    0.00                    1.00
+tumor  inverted           n=100                    0.00                    1.00
+
+Real screenshots, p(tumor)
+  cell_classifier.keras        Screenshot_normal=0.000  Screenshot_tumor=0.000
+  cell_classifier_v2.keras     Screenshot_normal=1.000  Screenshot_tumor=1.000
+
+Patient data (tumor if p >= 0.5)
+  cell_classifier.keras        10 tumor, 0 uncertain (0.2<p<0.8)
+  cell_classifier_v2.keras     12 tumor, 0 uncertain (0.2<p<0.8)
+  only cell_classifier.keras: []
+  only cell_classifier_v2.keras: ['Screenshot_normal.png', 'Screenshot_tumor.png']
